@@ -28,7 +28,7 @@ final class Reference implements StateUpdatingBlock
     public static function build(
         Context $Context,
         State $State,
-        Block $Block = null
+        Block|null $Block = null
     ) {
         if (\preg_match(
             '/^\[(.+?)\]:[ ]*+<?(\S+?)>?(?:[ ]+["\'(](.+)["\')])?[ ]*+$/',
